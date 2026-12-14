@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The portfolio of Dominick — a creative developer making thoughtful digital experiences."
+    />
+    <meta name="theme-color" content="#f5f4ef" />
+    <title>Dominick — Creative Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Dominick, back to home">
+        <span class="wordmark-icon" aria-hidden="true">D</span>
+        <span>dominick<span class="wordmark-period">.</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR SELECT PROJECTS</p>
+          <h1>Digital things,<br />made <span class="highlight">thoughtfully.</span></h1>
+          <div class="hero-bottom">
+            <p class="hero-intro">
+              Hey, I’m Dominick — a creative developer turning good ideas into
+              thoughtful, easy-to-use experiences.
+            </p>
+            <a class="round-link" href="#work" aria-label="Explore selected work">
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Abstract geometric artwork">
+          <div class="art-caption"><span>INDEPENDENT CREATIVE</span><span>EST. 2024</span></div>
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-grid"></div>
+          <span class="art-mark mark-one">D.</span>
+          <span class="art-mark mark-two">DESIGN<br />&amp; CODE</span>
+          <span class="art-index">01 — 04</span>
+        </div>
+
+        <div class="hero-meta">
+          <span>BASED ON PLANET EARTH</span>
+          <span>DESIGN&nbsp; + &nbsp;DEVELOPMENT</span>
+          <span>SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span>
+        </div>
+      </section>
+
+      <section class="work section-shell" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A FEW THINGS I DO</p>
+            <h2>Selected <span class="serif-word">work</span></h2>
+          </div>
+          <p class="section-note">A mix of thoughtful design and<br />careful development.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-large">
+            <a class="project-link" href="#contact" aria-label="Discuss a digital experiences project">
+              <div class="project-art project-art-one">
+                <div class="mock-browser">
+                  <div class="browser-bar"><i></i><i></i><i></i><span>studio—north.com</span></div>
+                  <div class="browser-content">
+                    <span class="mock-kicker">A NEW KIND OF STUDIO</span>
+                    <span class="mock-title">Make room<br />for more.</span>
+                    <span class="mock-button">DISCOVER MORE <b>↗</b></span>
+                    <div class="mock-shape"></div>
+                  </div>
+                </div>
+                <span class="project-number">01</span>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-info">
+                <div><h3>Digital experiences</h3><p>Clear ideas, brought to life online.</p></div>
+                <span class="project-type">DESIGN / DEVELOPMENT</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card project-small">
+            <a class="project-link" href="#contact" aria-label="Discuss a visual identity project">
+              <div class="project-art project-art-two">
+                <div class="identity-card">
+                  <span class="identity-small">GOOD THINGS GROW HERE</span>
+                  <span class="identity-name">field<br /><i>notes</i></span>
+                  <span class="identity-stamp">F / N</span>
+                  <span class="identity-bottom">A LITTLE MORE WILD</span>
+                </div>
+                <span class="project-number">02</span>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-info">
+                <div><h3>Visual identities</h3><p>Distinctive looks with a point of view.</p></div>
+                <span class="project-type">BRANDING</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card project-small">
+            <a class="project-link" href="#contact" aria-label="Discuss a creative development project">
+              <div class="project-art project-art-three">
+                <div class="code-window">
+                  <div class="code-top"><span></span><span></span><span></span><b>little-details.js</b></div>
+                  <div class="code-lines" aria-hidden="true">
+                    <span><i>01</i> <b>const</b> goodIdeas = [];</span>
+                    <span><i>02</i></span>
+                    <span><i>03</i> <b>function</b> <em>makeItReal</em>() {</span>
+                    <span><i>04</i> &nbsp; buildSomethingThoughtful();</span>
+                    <span><i>05</i> &nbsp; return <strong>"it just works"</strong>;</span>
+                    <span><i>06</i> }</span>
+                    <span><i>07</i></span>
+                    <span><i>08</i> makeItReal(); <span class="cursor"></span></span>
+                  </div>
+                </div>
+                <span class="project-number">03</span>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-info">
+                <div><h3>Creative development</h3><p>Little details. Smooth interactions.</p></div>
+                <span class="project-type">FRONT-END</span>
+              </div>
+            </a>
+          </article>
+        </div>
+        <p class="work-disclaimer">Concepts shown above are a snapshot of the kind of work I love to make.</p>
+      </section>
+
+      <section class="about section-shell" id="about">
+        <div class="about-label">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <span class="about-scribble" aria-hidden="true">✳</span>
+        </div>
+        <div class="about-copy">
+          <h2>Curious by nature.<br /><span class="serif-word">Thoughtful</span> by design.</h2>
+          <div class="about-details">
+            <p>
+              I’m Dominick. I care about how things look, how they work, and
+              how they make people feel. I bring design and development
+              together to create digital experiences that feel simple,
+              considered, and a little unexpected.
+            </p>
+            <div class="services">
+              <span>01 — WEB DESIGN</span>
+              <span>02 — FRONT-END DEVELOPMENT</span>
+              <span>03 — CREATIVE DIRECTION</span>
+              <span>04 — THE FINISHING TOUCHES</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-shell" id="contact">
+        <p class="eyebrow"><span class="status-dot"></span> GOT SOMETHING GOOD IN MIND?</p>
+        <h2>Let’s make<br />it <span class="serif-word">happen.</span></h2>
+        <a class="contact-link" href="mailto:?subject=Let%E2%80%99s%20work%20together">
+          START A CONVERSATION <span aria-hidden="true">↗</span>
+        </a>
+        <div class="contact-doodle" aria-hidden="true">✳</div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-mark" href="#home">
+        <span class="wordmark-icon" aria-hidden="true">D</span>
+        <span>dominick<span class="wordmark-period">.</span></span>
+      </a>
+      <span>MADE WITH INTENTION · <span id="current-year">2026</span></span>
+      <a class="back-to-top" href="#home">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>
